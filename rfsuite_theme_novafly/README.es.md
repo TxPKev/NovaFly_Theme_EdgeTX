@@ -12,7 +12,8 @@ Las imágenes muestran la emisora y RFSuite en inglés. Con la emisora en españ
 ## Qué necesitas
 
 - RadioMaster TX16S MK3 con EdgeTX 2.12.5 (el tema está dibujado para 800 x 480)
-- RFSuite 0.2.2 en la tarjeta SD
+- RFSuite en la tarjeta SD: el snapshot más reciente de https://github.com/rotorflight/rotorflight-lua-edgetx-suite/releases
+- Rotorflight 4.6 o más reciente en la controladora de vuelo
 
 ## Instalación
 

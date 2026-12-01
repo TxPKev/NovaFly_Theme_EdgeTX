@@ -13,7 +13,8 @@ teksten in het Nederlands.
 ## Wat je nodig hebt
 
 - RadioMaster TX16S MK3 met EdgeTX 2.12.5 (het thema is getekend voor 800 x 480)
-- RFSuite 0.2.2 op de SD-kaart
+- RFSuite op de SD-kaart: de nieuwste snapshot van https://github.com/rotorflight/rotorflight-lua-edgetx-suite/releases
+- Rotorflight 4.6 of nieuwer op de flightcontroller
 
 ## Installeren
 
