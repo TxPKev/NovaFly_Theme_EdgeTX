@@ -10,7 +10,8 @@ it: BANK, to read, set and save the headspeed of the bank you are flying.
 ## What you need
 
 - RadioMaster TX16S MK3 with EdgeTX 2.12.5 (the theme is drawn for 800 x 480)
-- RFSuite 0.2.2 on the SD card
+- RFSuite on the SD card: the newest snapshot from https://github.com/rotorflight/rotorflight-lua-edgetx-suite/releases
+- Rotorflight 4.6 or newer on the flight controller
 
 ## Install
 
