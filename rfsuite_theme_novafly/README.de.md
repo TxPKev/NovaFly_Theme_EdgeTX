@@ -1,6 +1,6 @@
 # NovaFly-Theme für das Rotorflight-Dashboard (EdgeTX, TX16S)
 
-[English](README.md) | Deutsch | [Español](README.es.md) | [Français](README.fr.md) | [Italiano](README.it.md) | [Nederlands](README.nl.md)
+[English](README.md) | Deutsch | [Español](README.es.md) | [Français](README.fr.md) | [Italiano](README.it.md) | [Nederlands](README.nl.md) | [简体中文](README.cn.md)
 
 Das NovaFly-Cockpit als Theme für das Dashboard der Rotorflight Suite für EdgeTX (RFSuite), und ein Schirm dahinter:
 BANK, zum Lesen, Stellen und Speichern der Drehzahl der Bank, die du gerade fliegst.
@@ -75,7 +75,7 @@ Geh zurück zum Bildschirm mit dem Widget RFSuite. Das ist das Cockpit am Boden:
 ![Cockpit am Boden](images/06_cockpit_ground.png)
 
 Halte den Finger lang auf den Schirm: das Cockpit geht ins Vollbild. Es sieht gleich aus, aber erst im Vollbild nimmt es
-Drücke an. **RTN** lang gedrückt verlässt das Vollbild.
+Touch an. **RTN** lang gedrückt verlässt das Vollbild.
 
 ## Das Cockpit
 
@@ -144,7 +144,7 @@ schließt BANK von selbst.
 
 ## Sprachen
 
-Deutsch, Englisch, Spanisch, Französisch, Italienisch und Niederländisch. Das Theme folgt der Sprache des Senders. Die
+Deutsch, Englisch, Spanisch, Französisch, Italienisch, Niederländisch und vereinfachtes Chinesisch. Das Theme folgt der Sprache des Senders. Die
 Wörter sind dieselben wie in NovaFly. Bei jeder anderen Sendersprache ist das Theme englisch.
 
 ## Lizenz
