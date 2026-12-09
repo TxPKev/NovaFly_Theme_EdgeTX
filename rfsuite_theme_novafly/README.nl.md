@@ -1,6 +1,6 @@
 # NovaFly-thema voor het Rotorflight-dashboard (EdgeTX, TX16S)
 
-[English](README.md) | [Deutsch](README.de.md) | [Español](README.es.md) | [Français](README.fr.md) | [Italiano](README.it.md) | Nederlands | [简体中文](README.cn.md)
+[English](README.md) | [Deutsch](README.de.md) | [Español](README.es.md) | [Français](README.fr.md) | [Italiano](README.it.md) | Nederlands
 
 De NovaFly-cockpit als thema voor het dashboard van de Rotorflight Suite voor EdgeTX (RFSuite), en één scherm erachter:
 BANK, om het toerental van de bank waarmee je vliegt te lezen, in te stellen en op te slaan.
@@ -146,7 +146,7 @@ BANK vanzelf.
 
 ## Talen
 
-Duits, Engels, Spaans, Frans, Italiaans, Nederlands en vereenvoudigd Chinees. Het thema volgt de taal van de zender. De woorden zijn dezelfde
+Duits, Engels, Spaans, Frans, Italiaans en Nederlands. Het thema volgt de taal van de zender. De woorden zijn dezelfde
 als in NovaFly. Bij elke andere zendertaal is het thema Engels.
 
 ## Licentie

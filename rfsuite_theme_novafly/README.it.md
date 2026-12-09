@@ -1,6 +1,6 @@
 # Tema NovaFly per il dashboard di Rotorflight (EdgeTX, TX16S)
 
-[English](README.md) | [Deutsch](README.de.md) | [Español](README.es.md) | [Français](README.fr.md) | Italiano | [Nederlands](README.nl.md) | [简体中文](README.cn.md)
+[English](README.md) | [Deutsch](README.de.md) | [Español](README.es.md) | [Français](README.fr.md) | Italiano | [Nederlands](README.nl.md)
 
 Il cockpit di NovaFly come tema per il dashboard della Rotorflight Suite per EdgeTX (RFSuite), e una schermata dietro:
 BANK, per leggere, impostare e salvare i giri rotore del banco con cui stai volando.
@@ -143,7 +143,7 @@ BANK si chiude da solo.
 
 ## Lingue
 
-Tedesco, inglese, spagnolo, francese, italiano, olandese e cinese semplificato. Il tema segue la lingua della radio. Le parole sono le
+Tedesco, inglese, spagnolo, francese, italiano e olandese. Il tema segue la lingua della radio. Le parole sono le
 stesse di NovaFly. Con qualsiasi altra lingua della radio il tema è in inglese.
 
 ## Licenza
